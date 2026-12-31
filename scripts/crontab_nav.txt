@@ -1,0 +1,1 @@
+﻿0 20 * * 1-5 cd /path/to/Bluestock && /path/to/venv/bin/python live_nav_fetch.py >> logs/nav_fetch.log 2>&1
