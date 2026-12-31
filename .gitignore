@@ -3,3 +3,14 @@
 .ipynb_checkpoints/
 .env
 venv/
+
+*.db
+
+# Ignore local databases and environments
+*.db
+*.sqlite
+*.sqlite3
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
